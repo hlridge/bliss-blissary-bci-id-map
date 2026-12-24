@@ -8052,7 +8052,7 @@
   {
     "blissaryId": 1612,
     "bciAvId": 13941,
-    "blissSvgBuilderCode": "B313;B86/B319/B5/B428/B11/B953"
+    "blissSvgBuilderCode": "B313;B86/B319/B5/B2115/B953"
   },
   {
     "blissaryId": 1613,
@@ -9382,7 +9382,7 @@
   {
     "blissaryId": 1878,
     "bciAvId": 14967,
-    "blissSvgBuilderCode": "B313;B86/B111/B428/B11/B953"
+    "blissSvgBuilderCode": "B313;B86/B111/B2115/B953"
   },
   {
     "blissaryId": 1879,
@@ -14272,7 +14272,7 @@
   {
     "blissaryId": 2857,
     "bciAvId": 21035,
-    "blissSvgBuilderCode": "B355/XA/XL/XL/XA/XH"
+    "blissSvgBuilderCode": "B355/!ALLAH!"
   },
   {
     "blissaryId": 2858,
@@ -18262,7 +18262,7 @@
   {
     "blissaryId": 3655,
     "bciAvId": 23202,
-    "blissSvgBuilderCode": "B457;B81/B428/B11/B813/B449/B401"
+    "blissSvgBuilderCode": "B457;B81/B2115/B813/B449/B401"
   },
   {
     "blissaryId": 3656,
@@ -23567,7 +23567,7 @@
   {
     "blissaryId": 4716,
     "bciAvId": 24759,
-    "blissSvgBuilderCode": "B513/B106/B428/B11"
+    "blissSvgBuilderCode": "B513/B106/B2115"
   },
   {
     "blissaryId": 4717,
@@ -24697,7 +24697,7 @@
   {
     "blissaryId": 4942,
     "bciAvId": 25118,
-    "blissSvgBuilderCode": "B838/AK:0/B1049/XM"
+    "blissSvgBuilderCode": "B838/AK:0/B1049/!M!"
   },
   {
     "blissaryId": 4943,
@@ -25772,7 +25772,7 @@
   {
     "blissaryId": 5157,
     "bciAvId": 25381,
-    "blissSvgBuilderCode": "B837/B313/B967/XS"
+    "blissSvgBuilderCode": "B837/B313/B967/!S!"
   },
   {
     "blissaryId": 5158,
@@ -25902,22 +25902,22 @@
   {
     "blissaryId": 5183,
     "bciAvId": 25414,
-    "blissSvgBuilderCode": "B243/XD/XE/XU"
+    "blissSvgBuilderCode": "B243/!DEU!"
   },
   {
     "blissaryId": 5184,
     "bciAvId": 25415,
-    "blissSvgBuilderCode": "B414/B243/XD/XE/XU"
+    "blissSvgBuilderCode": "B414/B243/!DEU!"
   },
   {
     "blissaryId": 5185,
     "bciAvId": 25416,
-    "blissSvgBuilderCode": "B243/XT/XH/XA"
+    "blissSvgBuilderCode": "B243/!THA!"
   },
   {
     "blissaryId": 5186,
     "bciAvId": 25417,
-    "blissSvgBuilderCode": "B243/XR/XO/XU"
+    "blissSvgBuilderCode": "B243/!ROU!"
   },
   {
     "blissaryId": 5187,
@@ -25927,17 +25927,17 @@
   {
     "blissaryId": 5188,
     "bciAvId": 25419,
-    "blissSvgBuilderCode": "B412/B414/B243/XD/XE/XU"
+    "blissSvgBuilderCode": "B412/B414/B243/!DEU!"
   },
   {
     "blissaryId": 5189,
     "bciAvId": 25420,
-    "blissSvgBuilderCode": "B412/B414/B243/XR/XO/XU"
+    "blissSvgBuilderCode": "B412/B414/B243/!ROU!"
   },
   {
     "blissaryId": 5190,
     "bciAvId": 25421,
-    "blissSvgBuilderCode": "B414/B243/XR/XO/XU"
+    "blissSvgBuilderCode": "B414/B243/!ROU!"
   },
   {
     "blissaryId": 5191,
@@ -25947,12 +25947,12 @@
   {
     "blissaryId": 5192,
     "bciAvId": 25423,
-    "blissSvgBuilderCode": "B412/B414/B243/XT/XH/XA"
+    "blissSvgBuilderCode": "B412/B414/B243/!THA!"
   },
   {
     "blissaryId": 5193,
     "bciAvId": 25424,
-    "blissSvgBuilderCode": "B414/B243/XT/XH/XA"
+    "blissSvgBuilderCode": "B414/B243/!THA!"
   },
   {
     "blissaryId": 5194,
@@ -27487,17 +27487,17 @@
   {
     "blissaryId": 5500,
     "bciAvId": 25901,
-    "blissSvgBuilderCode": "B243/XL/XA/XT"
+    "blissSvgBuilderCode": "B243/!LAT!"
   },
   {
     "blissaryId": 5501,
     "bciAvId": 25902,
-    "blissSvgBuilderCode": "B412/B414/B243/XL/XA/XT"
+    "blissSvgBuilderCode": "B412/B414/B243/!LAT!"
   },
   {
     "blissaryId": 5502,
     "bciAvId": 25903,
-    "blissSvgBuilderCode": "B414/B243/XL/XA/XT"
+    "blissSvgBuilderCode": "B414/B243/!LAT!"
   },
   {
     "blissaryId": 5503,
@@ -27582,7 +27582,7 @@
   {
     "blissaryId": 5519,
     "bciAvId": 25920,
-    "blissSvgBuilderCode": "B428;B99/B11"
+    "blissSvgBuilderCode": "B2115;B99"
   },
   {
     "blissaryId": 5520,
@@ -27782,7 +27782,7 @@
   {
     "blissaryId": 5559,
     "bciAvId": 25960,
-    "blissSvgBuilderCode": "B229/B218/B524"
+    "blissSvgBuilderCode": "B229/B218/!T!"
   },
   {
     "blissaryId": 5560,
@@ -31470,12 +31470,12 @@
   {
     "blissaryId": 6318,
     "bciAvId": 29402,
-    "blissSvgBuilderCode": "B216/XOH"
+    "blissSvgBuilderCode": "B216/!OH!"
   },
   {
     "blissaryId": 6319,
     "bciAvId": 29403,
-    "blissSvgBuilderCode": "B216/XOH/B374"
+    "blissSvgBuilderCode": "B216/!OH!/B374"
   },
   {
     "blissaryId": 6320,
@@ -32301,22 +32301,22 @@
   {
     "blissaryId": 6486,
     "bciAvId": 29755,
-    "blissSvgBuilderCode": "B1116/B345/XO/B22"
+    "blissSvgBuilderCode": "B1116/B345/!O!/B22"
   },
   {
     "blissaryId": 6487,
     "bciAvId": 29756,
-    "blissSvgBuilderCode": "B345/XO/B22"
+    "blissSvgBuilderCode": "B345/!O!/B22"
   },
   {
     "blissaryId": 6488,
     "bciAvId": 29757,
-    "blissSvgBuilderCode": "B345/XO"
+    "blissSvgBuilderCode": "B345/!O!"
   },
   {
     "blissaryId": 6489,
     "bciAvId": 29758,
-    "blissSvgBuilderCode": "B345/XC/XO/B21"
+    "blissSvgBuilderCode": "B345/!CO!/B21"
   },
   {
     "blissaryId": 6490,
@@ -32496,12 +32496,12 @@
   {
     "blissaryId": 6525,
     "bciAvId": 29811,
-    "blissSvgBuilderCode": "B894;B97/B956/B963/XH/XI/XV"
+    "blissSvgBuilderCode": "B894;B97/B956/B963/!HIV!"
   },
   {
     "blissaryId": 6526,
     "bciAvId": 29812,
-    "blissSvgBuilderCode": "B516/XA/XI/XD/XS"
+    "blissSvgBuilderCode": "B516/!AIDS!"
   },
   {
     "blissaryId": 6527,
@@ -32651,7 +32651,7 @@
   {
     "blissaryId": 6556,
     "bciAvId": 29850,
-    "blissSvgBuilderCode": "B275/B345/XC"
+    "blissSvgBuilderCode": "B275/B345/!C!"
   },
   {
     "blissaryId": 6557,
